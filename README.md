@@ -1,4 +1,4 @@
-# RetailVision AI — Retail Shelf Gap Detection
+# RetailVision AI: Retail Shelf Gap Detection
 
 Real-time stockout detection system using **YOLO11n** for retail shelf monitoring. Identifies empty shelf spaces (gaps) from camera images to enable faster restocking and reduce revenue loss.
 
@@ -10,7 +10,7 @@ Real-time stockout detection system using **YOLO11n** for retail shelf monitorin
 
 ## The Problem
 
-Retail stockouts cost the industry $1 trillion annually (IHL Group). Manual shelf walks happen only 2-3 times per day, leaving gaps undetected for hours. Each hour a gap exists, the store loses an estimated $75 in revenue per gap ($25 avg product × 30% customer walkaway rate × 10 customers/hour — see ROI Calculator in dashboard for adjustable assumptions).
+Retail stockouts cost the industry $1 trillion annually (IHL Group). Manual shelf walks happen only 2-3 times per day, leaving gaps undetected for hours. Each hour a gap exists, the store loses an estimated $75 in revenue per gap ($25 avg product × 30% customer walkaway rate × 10 customers/hour, see ROI Calculator in dashboard for adjustable assumptions).
 
 ## The Solution
 
@@ -42,7 +42,7 @@ from Roboflow Universe.
 
 ### Data Quality Audit
 
-The original Roboflow dataset reported **98.8% mAP** — but an audit revealed:
+The original Roboflow dataset reported **98.8% mAP**, but an audit revealed:
 
 - 56.8% cross-split data leakage (same source images in train and validation)
 - 896 mislabeled class-0 annotations (visually verified as inconsistent)
@@ -131,8 +131,8 @@ streamlit run dashboard/app.py
 ### Installation
 
 ```bash
-git clone https://github.com/marianunez-data/retailvision-ai.git
-cd retailvision-ai
+git clone https://github.com/marianunez-data/retail-vision-ai.git
+cd retail-vision-ai
 
 # Create virtual environment
 python -m venv .venv
@@ -173,7 +173,6 @@ python -m pytest tests/ -v
 | **Tracking**   | MLflow, YAML config                       |
 | **Testing**    | pytest (11 tests)                         |
 | **Data**       | Pandas, NumPy, OpenCV                     |
-| **Deployment** | Docker, compatible with AWS / GCP / Azure |
 
 ---
 
