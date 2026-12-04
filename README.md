@@ -195,7 +195,7 @@ python -m pytest tests/ -v
 
 ## Author
 
-**Maria Camila Gonzalez Núñez**
+**Maria Camila Gonzalez Nuñez**
 Data Scientist & Analyst
 
 - Portfolio: [marianunez-data.github.io](https://marianunez-data.github.io)
